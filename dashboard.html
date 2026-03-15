@@ -1,0 +1,15 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h2>Welcome Account: {{ user.account_number }}</h2>
+    <h3>Balance: &#8377; {{ user.balance }}</h3>
+
+    <a href="/transaction">Make Transaction</a><br><br>
+    <a href="/logout">Logout</a>
+</body>
+</html>
